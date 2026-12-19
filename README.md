@@ -4,7 +4,7 @@
 
 Magic Addon enables developers to package shell scripts, device customizations, and interactive WebUI interfaces into reusable ZIP modules.
 
-Originally developed for [Magic Tuner](https://github.com/banglevv20/magic-tuner), Magic Addon is being documented as a public module specification that other Android applications can implement independently.
+Originally developed for [Magic Tuner](https://github.com/banglevv20/magic-tuner), Magic Addon is documented as a public module specification that other Android applications can implement independently.
 
 ## Purpose
 
@@ -116,7 +116,7 @@ Remote WebUI resources and external navigation are restricted in the current imp
 | --- | --- |
 | [Magic Tuner](https://play.google.com/store/apps/details?id=com.levv.gametuner) | Current reference implementation |
 
-Other developers are invited to follow the package format, lifecycle rules, and WebUI conventions as the specification is finalized. Host applications should explicitly document supported access modes and API capabilities.
+Other developers are invited to follow the package format, lifecycle rules, and WebUI conventions based on the current documented format. Host applications should explicitly document supported access modes and API capabilities.
 
 ## Security
 
@@ -126,7 +126,7 @@ Avoid assuming that a command will work on every device. Test installations, rep
 
 ## Project Status
 
-The public Magic Addon specification is in development. This README introduces the current format implemented in Magic Tuner. Read the [Magic Addon Specification v1.0 (Draft)](SPECIFICATION.md) for the current technical requirements. Detailed WebUI API documentation, specification versioning, and official template distribution will be maintained in this repository.
+This repository documents the current Magic Addon format used by Magic Tuner and its v4.0.0 template. Read the [Magic Addon Specification — v4.0.0 format](SPECIFICATION.md) for the current technical requirements. Detailed WebUI API documentation, specification versioning, and official template distribution will be maintained in this repository.
 
 Magic Addon is a separate module format. It is not a Root provider and does not require Magisk module compatibility.
 
