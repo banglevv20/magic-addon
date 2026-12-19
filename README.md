@@ -85,7 +85,8 @@ The current implementation uses `magicver` as a required Magic Addon package mar
 | Operation | Behavior |
 | --- | --- |
 | Install / Reinstall | Run the installation routine and apply customization scripts after successful installation. |
-| Enable / Refresh | Reapply eligible customization scripts. |
+| Enable | Reapply eligible customization scripts. |
+| Refresh | Re-read the stored module status without executing scripts. |
 | Disable | Run the cleanup routine, if provided, and stop automatic customization. |
 | Uninstall | Run the cleanup routine, if provided, and remove the module. |
 | Automatic execution | In Magic Tuner, enabled modules are reapplied when the host is opened with the required access, normally once per device boot after successful execution. |
@@ -121,7 +122,7 @@ Avoid assuming that a command will work on every device. Test installations, rep
 
 ## Project Status
 
-The public Magic Addon specification is in development. This README introduces the current format implemented in Magic Tuner. Detailed lifecycle requirements, WebUI API documentation, specification versioning, and the official template distribution will be maintained in this repository.
+The public Magic Addon specification is in development. This README introduces the current format implemented in Magic Tuner. Read the [Magic Addon Specification v1.0 (Draft)](SPECIFICATION.md) for the current technical requirements. Detailed WebUI API documentation, specification versioning, and official template distribution will be maintained in this repository.
 
 Magic Addon is a separate module format. It is not a Root provider and does not require Magisk module compatibility.
 
