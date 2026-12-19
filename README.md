@@ -26,6 +26,10 @@ Magic Addon defines the package format and module behavior. A compatible host ap
 
 Magic Addon does not grant Root access or bypass Android security restrictions. Commands are limited by the permissions available in the selected execution environment.
 
+## Official Template
+
+Download [Magic Addon Template v4.0.0](https://github.com/banglevv20/magic-addon/releases/tag/template-v4.0.0) or get the [ZIP package](https://github.com/banglevv20/magic-addon/releases/download/template-v4.0.0/Magic.Addon.v4.0.0.zip).
+
 ## Module Structure
 
 The official template uses the following structure:
