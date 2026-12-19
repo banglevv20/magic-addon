@@ -1,10 +1,10 @@
-# Magic Addon Specification v1.0
+# Magic Addon Specification
 
-**Status:** Draft — based on the current Magic Tuner implementation (December 2026).
+**Current format:** Magic Addon Template v4.0.0, as implemented by Magic Tuner (December 2026).
 
-This document defines the proposed interoperable package format and lifecycle for Magic Addon. It is intended for module authors and developers of compatible Android host applications.
+This document describes the current Magic Addon package format and lifecycle as a reference for interoperable implementations. It is intended for module authors and developers of compatible Android host applications.
 
-The words **MUST**, **SHOULD**, and **MAY** identify mandatory, recommended, and optional behavior for this draft, respectively. Reference-host implementation details are labeled separately. This draft does not introduce new runtime requirements into existing Magic Tuner releases.
+The words **MUST**, **SHOULD**, and **MAY** identify mandatory, recommended, and optional behavior for compatible implementations, respectively. Reference-host implementation details are labeled separately. This document records the current format without introducing new runtime requirements or metadata fields into existing modules. Independent host implementations still require compatibility testing.
 
 ## 1. Scope
 
@@ -248,8 +248,8 @@ The host SHOULD report which capabilities are supported, and must not present a 
 
 ## 11. Specification evolution
 
-This document is version 1.0 in draft form. Its version is separate from the module's `version`, `versionCode`, and legacy `magicver` field.
+This specification follows the currently distributed Magic Addon Template v4.0.0. There is no independent specification-version field in the module format. The module's `version` and `versionCode` describe the module release, while `magicver` remains the existing package marker.
 
-Future specification changes should preserve backward compatibility wherever possible and document changes in behavior or requirements. No new mandatory metadata field is introduced by this draft.
+Future specification changes should preserve backward compatibility wherever possible and document changes in behavior or requirements. No new mandatory metadata field is introduced by this specification.
 
 Magic Tuner is the current reference implementation. The specification and official template license are pending; see [README.md](README.md) for project status and attribution.
